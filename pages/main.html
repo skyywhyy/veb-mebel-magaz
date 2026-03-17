@@ -1,0 +1,35 @@
+<!--Баракин Денис 23ви1 вариант 2-->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="icon" href="../img/max.jpg" type="image/jpg">
+    <script src="../js/utils/jquery-3.7.1.js"></script>
+    <script type="module" src="../js/main.js" defer></script>
+</head>
+    <body>
+        <div id="hello-container">
+            <div>
+                Здравствуйте, <span id="user-name-display">...</span>
+                | посещений: <span id="user-count-logins">...</span>
+                | текущее время: <span id="server-time">...</span>
+            </div>
+            <div>
+                <button id="accButt">Редактировать профиль</button>
+                <button id="butt">Выйти</button>
+            </div>
+        </div>
+        <div id = "main-container">
+            <h1>
+                Мои заявки
+            </h1>
+            <button id="ticket-button">Создать новую</button>
+            <div id="tickets-container"></div>
+        </div>
+        <div class="overlay">
+            <div id="modal"></div>
+        </div>
+    </body>
+</html>
